@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plugin-registry-wiki-maintenance
-description: Maintain SigmaOS-plugin-registry-Wiki (sigmaos): Wiki documentation repository for SigmaOS-plugin-registry
+description: "Maintain SigmaOS-plugin-registry-Wiki (sigmaos): Wiki documentation repository for SigmaOS-plugin-registry"
 ---
 
 # SigmaOS-plugin-registry-Wiki Maintenance & Parity Skill
