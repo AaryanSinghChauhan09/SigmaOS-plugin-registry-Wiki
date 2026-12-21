@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-plugin-registry-Wiki
 - **Description:** Wiki documentation repository for SigmaOS-plugin-registry
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 1 shell script(s), ~78 LOC
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix build/test gates in wiki staging and agent rules (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
