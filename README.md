@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-plugin-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry) — declared dependency
+- [SigmaOS-plugin-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-plugin-registry) — Plugin registry — hosted plugin catalog and metadata service (Rails app with conformance test corpus)
